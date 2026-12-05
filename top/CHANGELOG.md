@@ -1,5 +1,35 @@
 # Changelog
 
+## [0.1.0](https://github.com/mcowger/omercnet-paseo-plugins/compare/top-v2.0.2...top-v0.1.0) (2026-12-05)
+
+
+### ⚠ BREAKING CHANGES
+
+* **top:** top now requires Paseo ^0.13.0; Paseo 0.11 and 0.12 hosts can no longer load it.
+* **top:** requires Paseo ^0.12.0. The includeBackground option throws on older hosts.
+
+### Features
+
+* add listing icon to plugin manifests ([#418](https://github.com/mcowger/omercnet-paseo-plugins/issues/418)) ([2e7aadd](https://github.com/mcowger/omercnet-paseo-plugins/commit/2e7aaddac381bb2a5c596f95b1f9b7b8aee89cb2))
+* **top:** add host resource monitor plugin ([#324](https://github.com/mcowger/omercnet-paseo-plugins/issues/324)) ([c9cfba4](https://github.com/mcowger/omercnet-paseo-plugins/commit/c9cfba45a207ebec3f11ba212db6428e235a8ed9))
+* **top:** import Icon from client/ui and require Paseo 0.13 or later ([#664](https://github.com/mcowger/omercnet-paseo-plugins/issues/664)) ([6675c56](https://github.com/mcowger/omercnet-paseo-plugins/commit/6675c5673aab32f04d5ac9071c743b204861e282))
+* **top:** list per-session load on macOS and Windows ([#330](https://github.com/mcowger/omercnet-paseo-plugins/issues/330)) ([504b590](https://github.com/mcowger/omercnet-paseo-plugins/commit/504b5907a3b44d72c0a15757a9a9f6e7ca03dd29))
+
+
+### Bug Fixes
+
+* **deps:** drop the upper bound from requirements.paseo ([#722](https://github.com/mcowger/omercnet-paseo-plugins/issues/722)) ([cceaf7f](https://github.com/mcowger/omercnet-paseo-plugins/commit/cceaf7f5e9ea6d5b43df2282d5371c227ca3e324))
+* **deps:** require a minimum Paseo version capped below the next minor ([#715](https://github.com/mcowger/omercnet-paseo-plugins/issues/715)) ([0e31015](https://github.com/mcowger/omercnet-paseo-plugins/commit/0e310153025bfc6e7d616fe9a5c64d8845daf4e6))
+* **deps:** support Paseo 0.14.0-beta.1 ([0f019e0](https://github.com/mcowger/omercnet-paseo-plugins/commit/0f019e054992660f589c14894c4382d51325dc31))
+* **deps:** support Paseo 0.15.0-beta.1 ([#479](https://github.com/mcowger/omercnet-paseo-plugins/issues/479)) ([89f4559](https://github.com/mcowger/omercnet-paseo-plugins/commit/89f45597a6f634c856def38ed6a5a76782083a8b))
+* **deps:** support Paseo 0.16 ([#574](https://github.com/mcowger/omercnet-paseo-plugins/issues/574)) ([e53096c](https://github.com/mcowger/omercnet-paseo-plugins/commit/e53096cea4c11ed81de3757c9f9710fa0042b723))
+* **deps:** support Paseo 0.17.0-beta.1 ([b099c0e](https://github.com/mcowger/omercnet-paseo-plugins/commit/b099c0ef5e1268127e84e382b8452a83413d8952))
+* **deps:** support Paseo 0.18.1 ([#709](https://github.com/mcowger/omercnet-paseo-plugins/issues/709)) ([6365fba](https://github.com/mcowger/omercnet-paseo-plugins/commit/6365fba8dcc7a16ffaa74ec3fa2f042a5d8b02e1))
+* **plugins:** accept Paseo 0.13 in the plugin manifest range ([bdb9435](https://github.com/mcowger/omercnet-paseo-plugins/commit/bdb943595515ab7f21a93c66cffeb6844bacdcdb))
+* **plugins:** declare Paseo 0.12 compatibility ([7dbbe2a](https://github.com/mcowger/omercnet-paseo-plugins/commit/7dbbe2a15aa7fb92ae846afa89a174cbed749f8e))
+* **top:** attribute agents in background workspaces ([#345](https://github.com/mcowger/omercnet-paseo-plugins/issues/345)) ([fee66d6](https://github.com/mcowger/omercnet-paseo-plugins/commit/fee66d64cf46cd3a07351d9308ff017e9d62d38b))
+* **top:** derive PaseoApi type from plugin SDK so npm installs build ([#358](https://github.com/mcowger/omercnet-paseo-plugins/issues/358)) ([477b85d](https://github.com/mcowger/omercnet-paseo-plugins/commit/477b85d478d1e1fdc7a26795ae121b0312ee6462))
+
 ## [2.0.2](https://github.com/omercnet/paseo-plugins/compare/top-v2.0.1...top-v2.0.2) (2026-12-01)
 
 
